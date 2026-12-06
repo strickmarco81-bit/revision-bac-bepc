@@ -1,0 +1,16 @@
+{
+  "name": "RÉVISION BAC · BEPC — Congo",
+  "short_name": "Révision BAC",
+  "description": "Cours, annales et livres du BAC et du BEPC, hors connexion.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2EEE4",
+  "theme_color": "#F2EEE4",
+  "icons": [
+    { "src": "icons/icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
