@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F2EEE4">
+<title>RÉVISION BAC · BEPC — Congo-Brazzaville</title>
+<meta name="description" content="Les cours, les annales et les livres du BAC et du BEPC, consultables hors connexion.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icone-192.png">
+<link rel="apple-touch-icon" href="icons/icone-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Révision BAC">
+<meta property="og:title" content="RÉVISION BAC · BEPC — Congo">
+<meta property="og:description" content="Cours, annales et livres du BAC et du BEPC, hors connexion.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header class="top" id="top">
+  <button class="back" id="retour" hidden aria-label="Retour"><span class="chev"></span></button>
+  <a class="brand" href="#/carte">
+    <span class="brand-name">RÉVISION BAC · BEPC</span>
+  </a>
+  <span class="top-right" id="top-right"></span>
+</header>
+
+<main id="vue" tabindex="-1"></main>
+
+<footer class="foot" id="pied"></footer>
+
+<nav class="nav" aria-label="Navigation principale">
+  <a href="#/carte" data-route="carte">CARTE</a>
+  <a href="#/niveaux" data-route="niveaux">COURS</a>
+  <a href="#/annales" data-route="annales">ANNALES</a>
+  <a href="#/livres" data-route="livres">LIVRES</a>
+  <a href="#/reglages" data-route="reglages">RÉGLAGES</a>
+</nav>
+
+<div class="maj" id="maj" hidden><span>Nouvelle édition disponible.</span><button id="appliquer">Mettre à jour</button></div>
+
+<script src="content/contenu.js"></script>
+<script src="content/livres.js"></script>
+<script src="content/manuels.js"></script>
+<script src="content/annales.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
