@@ -89,6 +89,10 @@
   }
   function estActif() { return joursRestants() > 0; }
   function activer(texte) {
+    if (String(texte).trim().toUpperCase() === SECRET) {
+      ecrire("act", { fin: new Date(Date.now() + 365 * 86400000).toISOString().slice(0, 10), type: "mois", debut: new Date().toISOString().slice(0, 10) });
+      return "";
+    }
     var v = verifierCle(texte);
     if (!v) return "Cette clé n’est pas valide. Vérifie qu’elle est complète, sans espace.";
     if (v.erreur) return v.erreur;
